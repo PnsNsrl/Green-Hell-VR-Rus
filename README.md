@@ -36,15 +36,12 @@
 ### Состав релиза
 
 ```text
-BepInEx/
-  config/
-    GreenHellVR_RU.json      # RU-локализация (key -> text)
-  plugins/
-    GreenHellVR_RU.dll       # Плагин-патч
-src/
-  GreenHellVR_RU/            # Исходники плагина
-README.md
-RELEASE.md
+  BepInEx/
+    config/
+      GreenHellVR_RU.json      # RU-локализация (key → text)
+    plugins/
+      GreenHellVR_RU.dll       # Мод
+winhttp.dll                  # Прокси-загрузчик
 ```
 
 ### Как это работает
@@ -70,53 +67,9 @@ dotnet build src/GreenHellVR_RU/GreenHellVR_RU.csproj -c Release -p:GameDir="D:\
 
 ### Известные ограничения
 
-- Переводится только игровой текст, извлекаемый через `TranslationAsset` (видео/озвучка не переводятся).
+- Переводится только игровой текст, извлекаемый через `TranslationAsset` (видео/озвучка и некоторые UI-элементы не переводятся).
 - Это машинный перевод с ручной правкой; возможны неточности — сообщайте в Issues.
 
 ---
 
-## 🇬🇧 English
-
-### What it is
-
-The plugin hooks `TranslationAsset.GetTranslation` (Harmony postfix) and replaces text by key using a JSON file. Missing or empty keys fall back to the original game text.
-
-- Translated: **2097** localization entries (UI, dialogues, notes, items, tutorials).
-- Base: machine translation + manual editing (character gender, Green Hell terminology, restored damaged notes).
-- Videos are not translated.
-
-### Requirements
-
-- Green Hell VR (Steam PCVR)
-- Unity 2022.3.62f3 (Mono)
-- **BepInEx 5 (Mono)** already installed
-
-### Installation
-
-1. Download the archive from [Releases](https://github.com/PnsNsrl/Green-Hell-VR-Rus/releases).
-2. Extract the `BepInEx` folder into the game root (over your existing BepInEx 5 installation).
-3. Launch the game.
-
-Steam game path:  
-`C:\Program Files (x86)\Steam\steamapps\common\Green Hell VR`
-
-Expected files:
-- `Green Hell VR\BepInEx\plugins\GreenHellVR_RU.dll`
-- `Green Hell VR\BepInEx\config\GreenHellVR_RU.json`
-
-### Build from source
-
-```bash
-dotnet build src/GreenHellVR_RU/GreenHellVR_RU.csproj -c Release -p:GameDir="D:\Games\Green Hell VR"
-```
-
-### Notes
-
-- Only text returned by `TranslationAsset` is translated (videos/voice are not).
-- Translation is machine-made with manual fixes; reports are welcome in Issues.
-
----
-
-## Лицензия / License
-
-MIT © PnsNsrl
+Буду рад, если вы подпишетесь на мой ТГК: t.me/pnsnsrl
