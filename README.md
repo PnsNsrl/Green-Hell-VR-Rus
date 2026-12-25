@@ -70,4 +70,4 @@ dotnet build src/GreenHellVR_RU/GreenHellVR_RU.csproj -c Release -p:GameDir="D:\
 
 ---
 
-Буду рад, если вы подпишетесь на мой ТГК: t.me/pnsnsrl
+## Буду рад, если вы подпишетесь на мой [Телеграм канал](https://t.me/pnsnsrl)
