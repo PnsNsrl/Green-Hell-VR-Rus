@@ -2,11 +2,6 @@
 
 > BepInEx 5 (Mono) плагин для полного русского перевода текста **Green Hell VR** (Steam PCVR).
 
-> BepInEx 5 (Mono) plugin that provides a full Russian text translation for **Green Hell VR** (Steam PCVR).
-
-**Автор / Author:** PnsNsrl  
-**Репозиторий / Repo:** https://github.com/PnsNsrl/Green-Hell-VR-Rus
-
 ---
 
 ## 🇷🇺 Русский
