@@ -15,31 +15,24 @@
 ### Требования
 
 - Green Hell VR (Steam PCVR)
-- Unity 2022.3.62f3 (Mono)
-- Уже установленный **BepInEx 5 (Mono)**
 
 ### Установка
 
 1. Скачайте архив из [Releases](https://github.com/PnsNsrl/Green-Hell-VR-Rus/releases).
-2. Распакуйте папку `BepInEx` из архива в корень игры (поверх уже установленного BepInEx 5).
+2. Распакуйте архив в корень игры.
 3. Запустите игру.
 
-Путь к игре (Steam):  
+Путь к игре Steam (по умолчанию):  
 `C:\Program Files (x86)\Steam\steamapps\common\Green Hell VR`
-
-В итоге должны лежать:
-- `Green Hell VR\BepInEx\plugins\GreenHellVR_RU.dll`
-- `Green Hell VR\BepInEx\config\GreenHellVR_RU.json`
 
 ### Состав релиза
 
 ```text
-  BepInEx/
-    config/
-      GreenHellVR_RU.json      # RU-локализация (key → text)
-    plugins/
-      GreenHellVR_RU.dll       # Мод
-winhttp.dll                  # Прокси-загрузчик
+BepInEx/
+  config/
+    GreenHellVR_RU.json      # RU-локализация (key → text)
+  plugins/
+    GreenHellVR_RU.dll       # Мод
 ```
 
 ### Как это работает
