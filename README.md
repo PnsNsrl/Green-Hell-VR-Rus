@@ -1,4 +1,4 @@
-# Green Hell VR — Русский перевод / Russian Translation
+# Green Hell VR — Русский перевод
 
 > BepInEx 5 (Mono) плагин для полного русского перевода текста **Green Hell VR** (Steam PCVR).
 
